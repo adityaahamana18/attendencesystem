@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShikshaCheck</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e3f2fd, #fef9e7);
+      color: #333;
+    }
+
+    .school-header {
+      background: linear-gradient(135deg, #1a73e8, #34a853);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      position: relative;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+    .school-header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    .school-header p {
+      font-size: 1.2rem;
+      color: #fefefe;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      padding: 40px;
+      margin-bottom: 40px;
+      transition: 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+    .card h2 {
+      color: #1a73e8;
+      margin-bottom: 20px;
+      border-bottom: 4px solid #fbbc05;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+
+    .feature-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .feature-card {
+      background: #fefefe;
+      border-radius: 18px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      background: #f0f8ff;
+    }
+    .feature-card i {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      color: #1a73e8;
+    }
+    .feature-card h3 {
+      color: #34a853;
+      margin-bottom: 10px;
+    }
+    .feature-card p {
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .btn i { margin-right: 8px; }
+    .btn-primary {
+      background: linear-gradient(135deg, #1a73e8, #34a853);
+      color: white;
+    }
+    .btn-primary:hover { transform: scale(1.05); }
+    .btn-secondary {
+      background: #fbbc05;
+      color: #333;
+    }
+    .btn-secondary:hover { background: #e6a900; }
+
+    .school-footer {
+      background: linear-gradient(135deg, #34a853, #1a73e8);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      border-top-left-radius: 50px;
+      border-top-right-radius: 50px;
+    }
+    .school-footer p { margin: 5px 0; }
+  </style>
+</head>
+<body>
+  <header class="school-header">
+    <h1><i class="fas fa-graduation-cap"></i> ShikshaCheck</h1>
+    <p>Face Recognition Attendance System</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>Track attendance with fun, simplicity, and advanced AI technology.</p>
+
+      <div class="feature-cards">
+        <div class="feature-card">
+          <i class="fas fa-user-plus"></i>
+          <h3>Register Student</h3>
+          <p>Add new students with their details & facial data.</p>
+          <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Register</a>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-camera"></i>
+          <h3>Mark Attendance</h3>
+          <p>Use camera & AI to mark students' attendance instantly.</p>
+          <a href="attendance.html" class="btn btn-secondary"><i class="fas fa-camera"></i> Start Attendance</a>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-file-download"></i>
+          <h3>Reports</h3>
+          <p>Generate & download daily/weekly/monthly reports.</p>
+          <a href="#" class="btn btn-primary"><i class="fas fa-file-download"></i> Download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="school-footer">
+    <p>© 2025 Procrastinator Coders</p>
+    <p>Powered by AI & OpenCV Facial Recognition</p>
+  </footer>
+</body>
+</html>
